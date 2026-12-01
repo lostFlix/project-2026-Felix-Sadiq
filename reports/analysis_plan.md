@@ -59,7 +59,7 @@ We use the **median** for group comparisons, because a few very expensive produc
 
 ## 3. Questions
 
-Owner: proposal, still to confirm with Sadiq.
+Owner: proposal, still to confirm with Sadiq. Update 1.12.: Q2 stays with Sadiq, Felix builds his own approach next to it (`notebooks/q2_basket.ipynb`) as a backup, so the page is not empty if Sadiq does not upload anything.
 
 ### Q1 - Protein per franc *(Felix)*
 **Question:** Which product and which shop gives me 100 g protein for the least money?
@@ -69,12 +69,16 @@ Owner: proposal, still to confirm with Sadiq.
 - Note: dry lentils/beans win (price per dry weight, need cooking) -> show them, but also a ranking "ready to eat" without dry legumes
 - Page: Ranking
 
-### Q2 - Shop comparison *(Sadiq)*
-**Question:** For the same product type, which shop is cheapest?
+### Q2 - Shop comparison *(Sadiq; Felix's approach next to it as backup)*
+**Question:** Which shop is the cheapest?
+
+**Felix's approach (backup):** if I buy the same high-protein basket, which shop is the cheapest?
 - Column: `price_per_kg` (real for all 4 shops)
-- Filter: only product types sold in at least 3 shops (20 of 22 types)
-- Method: `groupby(["product_type", "store"])["price_per_kg"].median()` -> table type x shop (`unstack` / `pivot_table`), count how often each shop is cheapest
-- Output: heatmap or grouped bar chart, "cheapest shop" count
+- Filter: only the 12 basket products (`basket_item`), normal prices only (no promo)
+- Method: `pivot_table` product x shop with the median `price_per_kg`, count which shop is cheapest per product (`idxmin`), basket total = sum over the 10 products that all 4 shops sell (fair comparison), then two checks: leave one product out, and keep promo prices
+- Output: bar chart of the basket total per shop
+- Note: Aldi and Lidl have very few rows for some products (1-2), so Aldi vs Lidl is close
+- Notebook: `notebooks/q2_basket.ipynb`
 - Page: Shop comparison
 
 ### Q3 - Protein per calorie *(Felix)*
@@ -125,7 +129,7 @@ We use Streamlit, one file per page in `app/pages/`. Each of us only edits his o
 | `src/load_data.py` | reads the clean CSV and applies the filters from section 2, used by every page | Felix |
 | `app/pages/home.py` | idea, data, limits | both |
 | `app/pages/ranking.py` | Q1, Q3, Q4 (+ dog food joke row) | Felix |
-| `app/pages/shops.py` | Q2 | Sadiq |
+| `app/pages/shops.py` | Q2 | Sadiq (Felix's basket version as backup) |
 | `app/pages/comparisons.py` | Q5, Q6 | Sadiq |
 
 All pages load the data with the same function, so both of us work with exactly the same 962 rows.

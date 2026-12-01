@@ -169,3 +169,14 @@ Q1 uses only normal prices (`promo == False`). The same filter on the basket cha
 - Migros/Coop counter items with "100 g" are a price per 100 g, so `package_g` = 100 (good for price per kg, wrong for Q7).
 - Aldi "Schweizer Käsespezialität, Gruyère" has no pack size (price per kg empty).
 - Sample size per shop in the Q1 notebook filter (protein categories, no joke, no promo, protein and price known): 1024 in total, Coop 389, Migros 382, Lidl 166, Aldi 87 (before this update: 958, Coop 363, Migros 356, Lidl 160, Aldi 79)
+
+## 6. kJ instead of kcal (1.12.)
+- 7 Migros product pages show kJ in the kcal field, so `kcal_100g` was about 4x too high: Ömür Hirtenkäse, Gazi Hirtenkäse, Alpro Skyr Alternative (2), Alnatura Tofu Nature, Seidentofu, Räuchertofu.
+- How we found it: `kcal_100g` divided by `4*protein + 4*carbs + 9*fat` is 4.1 to 4.7 for these rows. All other rows are below 2.
+- Fix in `build_products.py`: if `kcal_100g` is more than 3.5x the macro value, we divide by 4.184 (1 kcal = 4.184 kJ).
+- Effect: only `kcal_100g` and `protein_kcal_share` change, in exactly these 7 rows (for example Alnatura Tofu Nature 571 -> 136 kcal, share 0.105 -> 0.441). Prices and all other columns are unchanged.
+
+## 7. Tofu ready meals (1.12.)
+- 14 rows of type `tofu` are ready meals or processed snacks (burger, curry, teriyaki, tempura, piccata, brochettes, panko, bites, cubes, crunchy). The Q2 basket skipped them already, but they were still in the file.
+- Fix in `build_products.py`: same word list, these rows are dropped now (1696 -> 1682 rows). All other rows are unchanged, the Q2 result is the same.
+- Side effect for Q1: `best_per_type` can pick another row when two products have exactly the same `chf_per_100g_protein` (light_mozzarella, poulet_aufschnitt, milchalternative), because `sort_values` does not guarantee the order of ties.

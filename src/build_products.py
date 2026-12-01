@@ -221,6 +221,8 @@ d=d[~d['product'].str.contains(r'rösti toast|ganze bohnen|gebackene bohnen',cas
 # and green beans that got the canned-bean value -> drop
 d=d[~d['product'].str.contains(r"dreamies|blätterteig-minis|schinken-käsegipfel|salad box gruyère|lachs gemüsepfanne|knusperfilets, tomate-mozzarella|feta dip|feta und tofu gewürz|kichererbsenmehl|dahl rote linsen|linsen flips|brezel mit kichererbsen|sheba classic|vital balance|argeta",case=False,regex=True)]
 d=d[~((d.store=='lidl')&d['product'].isin(['Buschbohnen','Stangenbohnen']))]
+# tofu ready meals (burger, curry, teriyaki ...) are not plain tofu -> drop them, the Q2 basket skipped them before
+d=d[~((d.product_type=='tofu')&d['product'].str.contains(r'burger|tempura|piccata|curry|brochette|panko|teriyaki|bites|cubes|crunchy',case=False,regex=True))]
 # small seasoned chicken-breast packs (<=200 g) are cold cuts
 sm=(d.product_type=='haehnchenbrust')&(d.package_g<=200)&d['product'].str.contains(r'gewürzt|pfeffer|hauchdünn|gekocht',case=False,regex=True)&~d['product'].str.contains(r'stück|spiess',case=False,regex=True)
 d.loc[sm,'product_type']='poulet_aufschnitt'
@@ -267,6 +269,13 @@ d.loc[m, 'nutrition_source'] = 'openfoodfacts (' + d.loc[m, 'url'].map(off['matc
 u=(d.product_type=='proteinshake')&d.store.isin(['lidl','aldi'])&d.nutrition_source.str.startswith('reference')
 d.loc[u,['kcal_100g','protein_100g','fat_100g','carbs_100g']]=np.nan
 d.loc[u,'nutrition_source']='unknown: shop shows no nutrition'
+# some Migros product pages show kJ instead of kcal -> the kcal value is about 4x too high
+# check: kcal should be close to 4*protein + 4*carbs + 9*fat, if it is more than 3.5x higher it is kJ
+# 1 kcal = 4.184 kJ -> we divide by 4.184
+macro_kcal = 4*d.protein_100g + 4*d.carbs_100g + 9*d.fat_100g
+is_kj = d.kcal_100g > 3.5*macro_kcal
+d.loc[is_kj, 'kcal_100g'] = (d.loc[is_kj, 'kcal_100g']/4.184).round(0)
+print(is_kj.sum(), "rows had kJ instead of kcal -> fixed")
 old_all = pd.read_csv('data/raw/first_dataset_56.csv')   # only used for the dog-food joke row
 # add the dog-food joke row from the first dataset
 dog=old_all[old_all.joke==True].reset_index(drop=True)
