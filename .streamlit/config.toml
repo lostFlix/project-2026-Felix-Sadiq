@@ -1,0 +1,5 @@
+# colours of the website: gray instead of the streamlit red
+[theme]
+base = "light"
+primaryColor = "#5f5f5f"
+secondaryBackgroundColor = "#ececec"

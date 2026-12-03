@@ -5,8 +5,7 @@ import matplotlib.pyplot as plt
 import streamlit as st
 
 st.title("Q3: Protein per calorie")
-st.write("Which products give the most protein for the fewest calories? (diet question) "
-         "We use the share of calories that come from protein: protein_100g * 4 / kcal_100g.")
+st.write("Which products give the most protein for the fewest calories?")
 
 df = pd.read_csv("data/processed/products_clean.csv")
 protein_cats = ["milch", "tierisch", "pflanzlich", "high_protein"]
@@ -48,7 +47,7 @@ st.dataframe(top10[["shop", "product", "diet", "protein_100g", "kcal_100g", "pro
                               "real_values": "Values from product page"}), hide_index=True)
 
 plt.figure(figsize=(8, 5))
-plt.barh(top10["product"] + " (" + top10["shop"] + ")", top10["protein_share_pct"])
+plt.barh(top10["product"] + " (" + top10["shop"] + ")", top10["protein_share_pct"], color="gray")
 plt.gca().invert_yaxis()   #best one on top
 plt.xlabel("% of calories from protein")
 plt.title("Most protein per calorie (top 10)")

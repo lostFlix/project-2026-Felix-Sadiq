@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import streamlit as st
 
 st.title("Q1: Protein per franc")
-st.write("Which product gives me 100 g protein for the least money? (lower = better)")
+st.write("Which product gives me 100 g protein for the least money?")
 
 df = pd.read_csv("data/processed/products_clean.csv")
 
@@ -38,16 +38,16 @@ if ready_only:
     df = df[~dry]   # ~ makes "not"
 
 cols = ["shop", "product", "type", "package_g", "price_chf", "protein_100g", "chf_per_100g_protein"]
-names = {"shop": "Shop", "product": "Product", "type": "Type", "package_g": "Pack (g)", "price_chf": "Price CHF",
+names = {"shop": "Shop", "product": "Product", "type": "Type", "package_g": "Pack (g)", "price_chf": "Price per pack (CHF)",
          "protein_100g": "Protein per 100 g", "chf_per_100g_protein": "CHF per 100 g protein"}
 
 st.subheader("Top 10 cheapest protein")
 top10 = df.sort_values("chf_per_100g_protein").head(10)
 st.dataframe(top10[cols].rename(columns=names), hide_index=True)
 
-labels = top10["product"] + " (" + top10["shop"] + ")"
+labels = top10["product"] + " (" + top10["shop"] + ", CHF " + top10["price_chf"].map("{:.2f}".format) + " per pack)"  #pack price in the label
 plt.figure(figsize=(8, 5))
-plt.barh(labels, top10["chf_per_100g_protein"])
+plt.barh(labels, top10["chf_per_100g_protein"], color="gray")
 plt.gca().invert_yaxis()   #so the cheapest is on top
 plt.xlabel("CHF per 100 g protein")
 plt.title("Cheapest protein (top 10)")
@@ -59,5 +59,3 @@ st.subheader("Cheapest product of each type")
 best_per_type = df.sort_values("chf_per_100g_protein").drop_duplicates(subset="product_type")
 st.dataframe(best_per_type[cols].rename(columns=names), hide_index=True)
 
-st.caption("Product types come from keywords in the product name, so a few rows can be wrong. "
-           "Lidl/Aldi protein values are mostly reference values per product type.")

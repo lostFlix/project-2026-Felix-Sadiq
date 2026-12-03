@@ -45,5 +45,4 @@ st.pyplot(plt.gcf())
 
 st.metric("Cheapest shop", total.index[0], f"CHF {total.iloc[1] - total.iloc[0]:.2f} cheaper than {total.index[1]}",
           delta_color="off")
-st.caption("This is a sum of prices per kg, not a real shopping bill. Check in the notebook: if we leave out "
-           "any one product, Aldi still wins. Aldi and Lidl have only 1-2 rows for some products.")
+st.caption("This is a sum of prices per kg, not a real shopping bill!!!")
