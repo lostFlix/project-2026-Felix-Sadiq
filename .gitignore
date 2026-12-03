@@ -222,3 +222,10 @@ __marimo__/
 .DS_Store
 data/raw/photos/
 *.zip
+
+# --- Q4 build your lunch: still work in progress, stays only on my laptop ---
+data/processed/lunch_*.csv
+notebooks/q4_build_lunch.ipynb
+src/build_lunch.py
+src/check_lunch.py
+src/combine_lunch.py
