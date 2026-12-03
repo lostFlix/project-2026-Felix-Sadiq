@@ -1996,9 +1996,9 @@ coop,tomaten,Naturaplan Bio Tomaten gehackt,2.85,800g,Preis pro 100 Gramm 0.36/1
 coop,tomaten,Bio 365 Tomaten geschält,1.20,400g,Preis pro 100 Gramm 0.30/100g,0,https://www.coop.ch/de/p/7268830,2026-11-25
 coop,tomaten,Naturaplan Bio Gehackte Tomaten Tetra Pak,1.65,390ml,Preis pro 100 Milliliter 0.42/100ml,0,https://www.coop.ch/de/p/7161087,2026-11-25
 coop,tomaten,Tomaten gehackt,2.10,800g,Preis pro 100 Gramm 0.26/100g,0,https://www.coop.ch/de/p/3020792,2026-11-25
-coop,gurke,Naturaplan,1.50,Naturaplan Bio Gurken,,0,https://www.coop.ch/de/p/7565172,2026-11-25
+coop,gurke,Naturaplan Bio Gurken,1.50,1 Stück,,0,https://www.coop.ch/de/p/7565172,2026-12-02
 coop,gurke,Prix Garantie Gurken 2 Stück,2.00,2ST,,0,https://www.coop.ch/de/p/6478135,2026-11-25
-coop,gurke,Coop,1.20,Gurke,,0,https://www.coop.ch/de/p/7563817,2026-11-25
+coop,gurke,Gurke,1.20,1 Stück,,0,https://www.coop.ch/de/p/7563817,2026-12-02
 coop,gurke,Snack Gurken,2.80,250g,Preis pro 100 Gramm 1.12/100g,0,https://www.coop.ch/de/p/6293670,2026-11-25
 coop,gurke,Gurken Nostrano ca. 500g,1.95,500g,Preis pro 100 Gramm 0.39/100g,0,https://www.coop.ch/de/p/3091252,2026-11-25
 coop,gurke,Mini Gurken Popits,1.95,150g,Preis pro 100 Gramm 1.30/100g,0,https://www.coop.ch/de/p/7659429,2026-11-25
@@ -3443,3 +3443,67 @@ lidl,high protein drink,Emmi Energy Milk High Protein Drink,2.89,330ml,1L = 8.76
 lidl,high protein drink,Emmi Energy Milk High Protein Drink,2.89,330ml,1L = 8.76 CHF,0,https://sortiment.lidl.ch/de/catalog/product/view/id/13080/s/emmi-energy-milk-high-protein-drink-5107288/category/2/,2026-11-30
 lidl,high protein drink,High Protein Milk Drink,2.29,1000ml,,0,https://sortiment.lidl.ch/de/catalog/product/view/id/14374/s/high-protein-milk-drink-5108469/category/2/,2026-11-30
 lidl,soja,High Protein Sojadrink,1.99,1l,,0,https://sortiment.lidl.ch/de/catalog/product/view/id/16136/s/high-protein-sojadrink-5716126/category/2/,2026-11-30
+lidl,birnen,Rote Birnen,3.99,kg,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/rote-birnen-0080298/category/2/,2026-12-02
+lidl,birnen,Nashi Birnen,0.79,Stück,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/nashi-birnen-0080316/category/2/,2026-12-02
+lidl,birnen,Schweizer Birnen,2.95,1kg,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/schweizer-birnen-0080285/category/2/,2026-12-02
+lidl,birnen,Schweizer Bio Birnen,2.99,500g,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/schweizer-bio-birnen-0081580/category/2/,2026-12-02
+lidl,kiwi,Kiwi,0.69,Stück,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/kiwi-0080676/category/2/,2026-12-02
+lidl,kiwi,Kiwi rot,1.79,3 Stück,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/kiwi-rot-0080688/category/2/,2026-12-02
+lidl,kiwi,Kiwi grün,3.95,1kg,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/kiwi-gruen-0080682/category/2/,2026-12-02
+lidl,kiwi,Bio Kiwi grün,2.99,500g,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/bio-kiwi-gruen-0081676/category/2/,2026-12-02
+lidl,kaki,Kaki,1.69,1kg,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/kaki-0080660/category/2/,2026-12-02
+lidl,kaki,Kaki,0.89,Stück,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/kaki-0080656/category/2/,2026-12-02
+lidl,kaki,Bio Kaki,2.49,500g,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/bio-kaki-0081677/category/2/,2026-12-02
+lidl,himbeeren,Himbeeren,4.95,250g,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/himbeeren-0080838/category/2/,2026-12-02
+lidl,heidelbeeren,Heidelbeeren,3.95,250g,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/heidelbeeren-0080823/category/2/,2026-12-02
+lidl,heidelbeeren,Heidelbeeren,4.95,400g,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/heidelbeeren-0080818/category/2/,2026-12-02
+lidl,heidelbeeren,Bio Heidelbeeren,2.89,125g,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/bio-heidelbeeren-0081685/category/2/,2026-12-02
+lidl,erdbeeren,Erdbeeren,4.95,500g,,0,https://sortiment.lidl.ch/de/catalog/product/view/s/erdbeeren-0080805/category/2/,2026-12-02
+coop,birnen,Naturaplan Bio Saisonbirnen vv 750g,4.45,750g,,0,https://www.coop.ch/de/p/6717925,2026-12-02
+coop,birnen,Birnen Williams IP-Suisse ca. 500g,1.9,500g,,0,https://www.coop.ch/de/p/7056986,2026-12-02
+coop,birnen,Prix Garantie Birnen,2.4,1000g,,0,https://www.coop.ch/de/p/7080249,2026-12-02
+coop,birnen,Birnen Conférence IP-Suisse ca. 500g,1.95,500g,,0,https://www.coop.ch/de/p/7346509,2026-12-02
+coop,birnen,Birnen QTee IP-Suisse ca. 500g,2.45,500g,,0,https://www.coop.ch/de/p/7056985,2026-12-02
+coop,birnen,Birnen Gute Luise IP-Suisse ca. 500g,1.85,500g,,0,https://www.coop.ch/de/p/7346508,2026-12-02
+coop,birnen,Bio Saisonbirne ca. 500g,2.95,500g,,0,https://www.coop.ch/de/p/7093680,2026-12-02
+coop,kiwi,Kiwi grün 1 Stück Zespri,1.1,1 Stück,,0,https://www.coop.ch/de/p/7129603,2026-12-02
+coop,kiwi,Kiwi grün 1 Stück Primagusto,1.3,1 Stück,,0,https://www.coop.ch/de/p/7080756,2026-12-02
+coop,kiwi,Kiwi grün Zespri Schale à 5 Stück,3.95,5 Stück,,0,https://www.coop.ch/de/p/7489673,2026-12-02
+coop,kiwi,Prix Garantie Kiwi,3.95,1000g,,0,https://www.coop.ch/de/p/3525117,2026-12-02
+coop,kiwi,Naturaplan Bio Kiwi,3.95,500g,,0,https://www.coop.ch/de/p/4111054,2026-12-02
+coop,kiwi,Naturaplan Bio Kiwi gelb,4.95,500g,,0,https://www.coop.ch/de/p/6328636,2026-12-02
+coop,kiwi,Bio Kiwi grün Stück,1.1,1 Stück,,0,https://www.coop.ch/de/p/7290250,2026-12-02
+coop,kaki,Naturaplan Bio Kaki Persimon 1 Stück,1.5,1 Stück,,0,https://www.coop.ch/de/p/6301931,2026-12-02
+coop,kaki,Naturaplan Bio Kaki weich 2 Stück,3.2,2 Stück,,0,https://www.coop.ch/de/p/3681468,2026-12-02
+coop,kaki,Kaki 4 Stück,2.95,4 Stück,,0,https://www.coop.ch/de/p/4046790,2026-12-02
+coop,kaki,Prix Garantie Kaki Persimon,2.5,1kg,,0,https://www.coop.ch/de/p/6500985,2026-12-02
+coop,himbeeren,Naturaplan Bio Himbeeren,5.95,200g,,0,https://www.coop.ch/de/p/4466856,2026-12-02
+coop,heidelbeeren,Prix Garantie Heidelbeeren,4.9,400g,,0,https://www.coop.ch/de/p/6764746,2026-12-02
+coop,heidelbeeren,Bio Heidelbeeren,4.95,200g,,0,https://www.coop.ch/de/p/7120575,2026-12-02
+coop,heidelbeeren,Heidelbeeren,3.95,250g,,0,https://www.coop.ch/de/p/3090123,2026-12-02
+coop,erdbeeren,Erdbeeren 500g,6.95,500g,,0,https://www.coop.ch/de/p/7489040,2026-12-02
+migros,birnen,Birnen,6.95,1kg,,0,https://www.migros.ch/de/product/260538204100,2026-12-02
+migros,birnen,Migros Birnen Gute Luise,3.5,1kg,,0,https://www.migros.ch/de/product/260509601000,2026-12-02
+migros,birnen,Birnen Kaiser Alexander,6.4,1kg,,0,https://www.migros.ch/de/product/260580901000,2026-12-02
+migros,birnen,Migros Birnen Williams,3.75,1kg,,0,https://www.migros.ch/de/product/260505301000,2026-12-02
+migros,birnen,Migros Birnen Conference,2.95,1kg,,0,https://www.migros.ch/de/product/260508101000,2026-12-02
+migros,birnen,M-Budget Birnen,3.6,1.5kg,,0,https://www.migros.ch/de/product/260533803400,2026-12-02
+migros,kiwi,Kiwi Gold,3.2,3 Stück,,0,https://www.migros.ch/de/product/264480302200,2026-12-02
+migros,kiwi,Migros Kiwi,3.5,500g,,0,https://www.migros.ch/de/product/264400504200,2026-12-02
+migros,kiwi,Zespri Kiwi Gold,2.55,3 Stück,,0,https://www.migros.ch/de/product/264400902200,2026-12-02
+migros,kiwi,Kiwi,3.6,500g,,0,https://www.migros.ch/de/product/264480102300,2026-12-02
+migros,kiwi,Extra Kiwi Rot,2.7,240g,,0,https://www.migros.ch/de/product/264400802200,2026-12-02
+migros,kiwi,Extra Kiwi Essreif,1.1,1 Stück,,0,https://www.migros.ch/de/product/264400613200,2026-12-02
+migros,kaki,Kaki,3.5,500g,,0,https://www.migros.ch/de/product/264882602300,2026-12-02
+migros,kaki,Kaki Weich,2.9,400g,,0,https://www.migros.ch/de/product/264882502300,2026-12-02
+migros,kaki,Migros Kaki Weich,2.95,700g,,0,https://www.migros.ch/de/product/264801702300,2026-12-02
+migros,kaki,Extra Kaki,4.5,1kg,,0,https://www.migros.ch/de/product/264802301000,2026-12-02
+migros,himbeeren,Himbeeren,6.95,250g,,0,https://www.migros.ch/de/product/265680502400,2026-12-02
+migros,himbeeren,Extra Himbeeren,7.95,250g,,0,https://www.migros.ch/de/product/265608802300,2026-12-02
+migros,himbeeren,Migros Himbeeren,4.95,250g,,0,https://www.migros.ch/de/product/265608702300,2026-12-02
+migros,heidelbeeren,Migros Heidelbeeren,3.95,250g,,0,https://www.migros.ch/de/product/265606702300,2026-12-02
+migros,heidelbeeren,Migros Heidelbeeren,4.95,400g,,0,https://www.migros.ch/de/product/265606703300,2026-12-02
+migros,heidelbeeren,Heidelbeeren,5.95,250g,,0,https://www.migros.ch/de/product/265680802400,2026-12-02
+coop,radieschen,Snack Radieschen,2.95,250g,,0,https://www.coop.ch/de/p/6293661,2026-12-02
+coop,radieschen,Prix Garantie Radieschen 1 Bund,1.5,1 Stück,,0,https://www.coop.ch/de/p/6497928,2026-12-02
+coop,kiwi,Zespri Kiwi Sungold 1 Stück,1.40,1 Stück,,0,https://www.coop.ch/de/p/7082139,2026-12-02

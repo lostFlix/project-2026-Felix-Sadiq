@@ -1,0 +1,102 @@
+store,fv_type,name,price_chf,size_text,price_basis,portion_g,piece_price_chf,kcal_portion,protein_portion,fat_portion,carbs_portion,nutrition_source,price_source,layer,url
+migros,apple,Migros Äpfel Gala,2.8,1 kg,per_kg,180,0.504,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260215704100
+migros,apple,Migros Äpfel Cox Orange,3.6,1 kg,per_kg,180,0.648,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260206601000
+migros,apple,Migros Äpfel Elstar,3.6,1 kg,per_kg,180,0.648,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260210601000
+migros,apple,Äpfel Gala,4.8,1 kg,per_kg,180,0.8639999999999999,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260282501000
+migros,apple,Migros Äpfel Süsslich,3.5,1 kg,per_kg,180,0.63,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260202001000
+migros,apple,Migros Äpfel Golden,2.8,1 kg,per_kg,180,0.504,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260220301000
+migros,apple,Äpfel Braeburn,6.3,1 kg,per_kg,180,1.134,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260289304100
+migros,apple,Äpfel,6.95,1 kg,per_kg,180,1.2510000000000001,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260205704100
+migros,apple,Äpfel Topaz,6.3,1 kg,per_kg,180,1.134,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260289004100
+migros,apple,Migros Äpfel Boskoop,2.95,1 kg,per_kg,180,0.531,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260205001000
+migros,apple,Migros Äpfel Braeburn Süss-säuerlich,3.1,1 kg,per_kg,180,0.5579999999999999,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260206101000
+migros,apple,Äpfel Pinova,6.3,1 kg,per_kg,180,1.134,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260285804100
+lidl,apple,Äpfel Pink Lady,4.79,1kg,per_kg,180,0.8622,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/12812/s/aepfel-pink-lady-0080215/category/2/
+lidl,apple,Schweizer Äpfel rot,2.79,1kg,per_kg,180,0.5022,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/12813/s/schweizer-aepfel-rot-0080227/category/2/
+lidl,apple,Schweizer Äpfel grün,2.79,1kg,per_kg,180,0.5022,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/12810/s/schweizer-aepfel-gruen-0080185/category/2/
+lidl,apple,Schweizer Äpfel rot,2.79,kg,per_kg,180,0.5022,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/13737/s/schweizer-aepfel-rot-0080220/category/2/
+migros,banana,Banane,2.95,1 kg,per_kg,120,0.531,106.8,1.32,0.36,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/264280101000
+migros,banana,Banane,3.5,1 kg,per_kg,120,0.63,106.8,1.32,0.36,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/264200601000
+migros,banana,Migros Banane,2.5,1 kg,per_kg,120,0.45,106.8,1.32,0.36,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/264200301000
+coop,banana,Naturaplan Bio Fairtrade Bananen ca. 1kg,3.2,1kg,per_kg,120,0.5760000000000001,106.8,1.32,0.36,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/6495669
+coop,banana,Fairtrade Bananen ca. 1kg,2.6,1kg,per_kg,120,0.46799999999999997,106.8,1.32,0.36,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/6495789
+lidl,banana,Bananen,1.19,1kg,per_kg,120,0.21419999999999997,106.8,1.32,0.36,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/12780/s/bananen-0080000/category/2/
+lidl,banana,Fairtrade Baby Bananen,3.69,1kg,per_kg,120,0.6642,106.8,1.32,0.36,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/15826/s/fairtrade-baby-bananen-0080021/category/2/
+lidl,banana,Fairtrade Bio Bananen,2.69,1kg,per_kg,120,0.4842,106.8,1.32,0.36,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/12782/s/fairtrade-bio-bananen-0081510/category/2/
+migros,cucumber,Migros Gurken,1.0,1 Stück,per_piece,150,1.0,22.5,1.05,0.15,5.4,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/271500513200
+migros,cucumber,Gurken,1.3,1 Stk.,per_piece,150,1.3,22.5,1.05,0.15,5.4,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/271580313200
+migros,cucumber,Migros Snack Gurken,2.35,250g,whole_box,250,2.35,37.5,1.75,0.25,9.000000000000002,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/271501202200
+migros,cucumber,Migros Gurken Nostrani,3.1,1 kg,per_kg,150,0.9299999999999999,22.5,1.05,0.15,5.4,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/271501501000
+migros,cucumber,Gurken,1.95,1 Stück,per_piece,150,1.95,22.5,1.05,0.15,5.4,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/271500613200
+coop,cucumber,Naturaplan Bio Gurken,1.5,1 Stück,per_piece,150,1.5,22.5,1.05,0.15,5.4,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/7565172
+coop,cucumber,Gurke,1.2,1 Stück,per_piece,150,1.2,22.5,1.05,0.15,5.4,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/7563817
+coop,cucumber,Snack Gurken,2.8,250g,whole_box,250,2.8,37.5,1.75,0.25,9.000000000000002,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/6293670
+coop,cucumber,Mini Gurken Popits,1.95,150g,whole_box,150,1.95,22.5,1.05,0.15,5.4,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/7659429
+lidl,cucumber,Gurke,0.99,Stück,per_piece,150,0.99,22.5,1.05,0.15,5.4,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/11820/s/gurke-0082231/category/2/
+lidl,cucumber,Bio Gurke,1.29,Stück,per_piece,150,1.29,22.5,1.05,0.15,5.4,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/11816/s/bio-gurke-0084535/category/2/
+lidl,cucumber,Snack Gurken,1.89,250g,whole_box,250,1.89,37.5,1.75,0.25,9.000000000000002,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/11796/s/snack-gurken-0082241/category/2/
+migros,tomato,Migros Tomaten,2.5,1kg,per_kg,150,0.375,27.0,1.35,0.3,5.85,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/271400708400
+coop,tomato,Rispentomaten ca. 1kg,3.95,1kg,per_kg,150,0.5925,27.0,1.35,0.3,5.85,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/3090149
+coop,tomato,Tomaten Peretti ca. 1kg,4.95,1kg,per_kg,150,0.7425,27.0,1.35,0.3,5.85,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/3090895
+coop,tomato,Fleischtomaten ca. 1kg,4.95,1kg,per_kg,150,0.7425,27.0,1.35,0.3,5.85,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/3090893
+lidl,tomato,Tomaten,2.49,1kg,per_kg,150,0.3735,27.0,1.35,0.3,5.85,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/11833/s/tomaten-0082488/category/2/
+lidl,tomato,Rispentomaten,2.95,kg,per_kg,150,0.44250000000000006,27.0,1.35,0.3,5.85,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/11831/s/rispentomaten-0082465/category/2/
+migros,pepper,Migros Snack Peperoni,2.2,250g,whole_box,250,2.2,77.5,2.5,0.75,15.000000000000002,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/271709002400
+migros,pepper,Migros Peperoni Rot,4.2,1 kg,per_kg,120,0.6300000000000001,37.2,1.2,0.36,7.2,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/271703401000
+migros,pepper,Peperoni Gemischt,7.95,1 kg,per_kg,120,1.1925000000000001,37.2,1.2,0.36,7.2,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/271708401000
+migros,pepper,Snack Peperoni,2.5,150g,whole_box,150,2.5,46.5,1.5,0.45,9.0,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/271781013300
+coop,pepper,Snack Peperoni,1.95,200g,whole_box,200,1.95,62.0,2.0,0.6,12.000000000000002,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/7496465
+lidl,pear,Schweizer Birnen,2.95,1kg,per_kg,180,0.531,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/12818/s/schweizer-birnen-0080285/category/2/
+lidl,pear,Rote Birnen,3.99,kg,per_kg,180,0.7182000000000001,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/15161/s/rote-birnen-0080298/category/2/
+lidl,pear,Nashi Birnen,0.79,Stück,per_piece,180,0.7900000000000001,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/12821/s/nashi-birnen-0080316/category/2/
+lidl,pear,Schweizer Birnen,2.95,kg,per_kg,180,0.531,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/id/12816/s/schweizer-birnen-0080275/category/2/
+coop,pear,Prix Garantie Birnen,2.4,1000g,per_kg,180,0.43199999999999994,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/7080249
+migros,pear,Birnen,6.95,1kg,per_kg,180,1.2510000000000001,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260538204100
+migros,pear,Migros Birnen Gute Luise,3.5,1kg,per_kg,180,0.63,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260509601000
+migros,pear,Birnen Kaiser Alexander,6.4,1kg,per_kg,180,1.1520000000000001,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260580901000
+migros,pear,Migros Birnen Williams,3.75,1kg,per_kg,180,0.6749999999999999,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260505301000
+migros,pear,Migros Birnen Conference,2.95,1kg,per_kg,180,0.531,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/260508101000
+coop,radish,Snack Radieschen,2.95,250g,whole_box,250,2.95,40.0,1.75,0.25,8.5,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/6293661
+coop,radish,Prix Garantie Radieschen 1 Bund,1.5,1 Stück,per_piece,125,1.5,20.0,0.875,0.125,4.25,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/6497928
+lidl,kiwi,Kiwi,0.69,Stück,per_piece,90,0.69,54.9,0.9900000000000001,0.45,13.23,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/s/kiwi-0080676/category/2/
+coop,kiwi,Kiwi grün 1 Stück Zespri,1.1,1 Stück,per_piece,90,1.1,54.9,0.9900000000000001,0.45,13.23,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/7129603
+coop,kiwi,Kiwi grün 1 Stück Primagusto,1.3,1 Stück,per_piece,90,1.3,54.9,0.9900000000000001,0.45,13.23,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/7080756
+coop,kiwi,Bio Kiwi grün Stück,1.1,1 Stück,per_piece,90,1.1,54.9,0.9900000000000001,0.45,13.23,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/7290250
+migros,kiwi,Extra Kiwi Essreif,1.1,1 Stück,per_piece,90,1.1,54.9,0.9900000000000001,0.45,13.23,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/264400613200
+coop,kiwi,Zespri Kiwi Sungold 1 Stück,1.4,1 Stück,per_piece,90,1.4,54.9,0.9900000000000001,0.45,13.23,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/7082139
+lidl,kaki,Kaki,0.89,Stück,per_piece,200,0.89,140.0,1.2,0.4,37.2,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/s/kaki-0080656/category/2/
+coop,kaki,Naturaplan Bio Kaki Persimon 1 Stück,1.5,1 Stück,per_piece,200,1.5,140.0,1.2,0.4,37.2,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/6301931
+coop,kaki,Prix Garantie Kaki Persimon,2.5,1kg,per_kg,200,0.5,140.0,1.2,0.4,37.2,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/6500985
+migros,kaki,Extra Kaki,4.5,1kg,per_kg,200,0.8999999999999999,140.0,1.2,0.4,37.2,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/264802301000
+lidl,raspberry,Himbeeren,4.95,250g,whole_box,250,4.95,130.0,3.0,1.75,29.75,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/s/himbeeren-0080838/category/2/
+coop,raspberry,Naturaplan Bio Himbeeren,5.95,200g,whole_box,200,5.95,104.0,2.4,1.4000000000000001,23.799999999999997,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/4466856
+migros,raspberry,Himbeeren,6.95,250g,whole_box,250,6.95,130.0,3.0,1.75,29.75,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/265680502400
+migros,raspberry,Extra Himbeeren,7.95,250g,whole_box,250,7.95,130.0,3.0,1.75,29.75,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/265608802300
+migros,raspberry,Migros Himbeeren,4.95,250g,whole_box,250,4.95,130.0,3.0,1.75,29.75,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/265608702300
+lidl,blueberry,Heidelbeeren,3.95,250g,whole_box,250,3.95,142.5,1.75,0.75,36.25,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/s/heidelbeeren-0080823/category/2/
+lidl,blueberry,Bio Heidelbeeren,2.89,125g,whole_box,125,2.89,71.25,0.875,0.375,18.125,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://sortiment.lidl.ch/de/catalog/product/view/s/bio-heidelbeeren-0081685/category/2/
+coop,blueberry,Bio Heidelbeeren,4.95,200g,whole_box,200,4.95,113.99999999999999,1.4000000000000001,0.6,28.999999999999996,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/7120575
+coop,blueberry,Heidelbeeren,3.95,250g,whole_box,250,3.95,142.5,1.75,0.75,36.25,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.coop.ch/de/p/3090123
+migros,blueberry,Migros Heidelbeeren,3.95,250g,whole_box,250,3.95,142.5,1.75,0.75,36.25,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/265606702300
+migros,blueberry,Heidelbeeren,5.95,250g,whole_box,250,5.95,142.5,1.75,0.75,36.25,"ai_estimate (typical raw value, not measured)",scraped,fruitveg,https://www.migros.ch/de/product/265680802400
+aldi,apple,Äpfel Pink Lady,4.79,1kg,per_kg,180,0.8622,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,apple,Schweizer Äpfel rot,2.79,1kg,per_kg,180,0.5022,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,apple,Schweizer Äpfel grün,2.79,1kg,per_kg,180,0.5022,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,apple,Schweizer Äpfel rot,2.79,kg,per_kg,180,0.5022,93.6,0.54,0.36,24.84,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,banana,Bananen,1.19,1kg,per_kg,120,0.21419999999999997,106.8,1.32,0.36,27.36,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,banana,Fairtrade Baby Bananen,3.69,1kg,per_kg,120,0.6642,106.8,1.32,0.36,27.36,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,banana,Fairtrade Bio Bananen,2.69,1kg,per_kg,120,0.4842,106.8,1.32,0.36,27.36,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,cucumber,Gurke,0.99,Stück,per_piece,150,0.99,22.5,1.05,0.15,5.4,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,cucumber,Bio Gurke,1.29,Stück,per_piece,150,1.29,22.5,1.05,0.15,5.4,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,cucumber,Snack Gurken,1.89,250g,whole_box,250,1.89,37.5,1.75,0.25,9.000000000000002,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,tomato,Tomaten,2.49,1kg,per_kg,150,0.3735,27.0,1.35,0.3,5.85,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,tomato,Rispentomaten,2.95,kg,per_kg,150,0.44250000000000006,27.0,1.35,0.3,5.85,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,pear,Schweizer Birnen,2.95,1kg,per_kg,180,0.531,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,pear,Rote Birnen,3.99,kg,per_kg,180,0.7182000000000001,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,pear,Nashi Birnen,0.79,Stück,per_piece,180,0.7900000000000001,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,pear,Schweizer Birnen,2.95,kg,per_kg,180,0.531,102.6,0.72,0.18,27.36,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,kiwi,Kiwi,0.69,Stück,per_piece,90,0.69,54.9,0.9900000000000001,0.45,13.23,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,kaki,Kaki,0.89,Stück,per_piece,200,0.89,140.0,1.2,0.4,37.2,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,raspberry,Himbeeren,4.95,250g,whole_box,250,4.95,130.0,3.0,1.75,29.75,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,blueberry,Heidelbeeren,3.95,250g,whole_box,250,3.95,142.5,1.75,0.75,36.25,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
+aldi,blueberry,Bio Heidelbeeren,2.89,125g,whole_box,125,2.89,71.25,0.875,0.375,18.125,"ai_estimate (typical raw value, not measured)",estimate (Lidl price),fruitveg,
