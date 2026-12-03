@@ -47,7 +47,9 @@ st.dataframe(top10[["shop", "product", "diet", "protein_100g", "kcal_100g", "pro
                               "real_values": "Values from product page"}), hide_index=True)
 
 plt.figure(figsize=(8, 5))
-plt.barh(top10["product"] + " (" + top10["shop"] + ")", top10["protein_share_pct"], color="gray")
+positions = range(len(top10))   #one place per row, so 2 products with the same name still get 2 bars
+plt.barh(positions, top10["protein_share_pct"], color="gray")
+plt.yticks(positions, top10["product"] + " (" + top10["shop"] + ")")
 plt.gca().invert_yaxis()   #best one on top
 plt.xlabel("% of calories from protein")
 plt.title("Most protein per calorie (top 10)")
