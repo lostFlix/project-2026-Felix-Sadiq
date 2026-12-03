@@ -108,7 +108,7 @@ Owner: proposal, still to confirm with Sadiq. Update 1.12.: Q2 stays with Sadiq,
 - New column: `bio = df["product"].str.contains("bio", case=False)` (133 Bio products after the filters; Coop Naturaplan products also have "Bio" in the name). Check by hand that no non-organic product matches.
 - Method: compare **inside the same product type** (otherwise we compare tofu with salmon): median `price_per_kg` Bio vs non-Bio per `product_type`, premium in % = `(bio / non_bio - 1) * 100`. Only types with at least 3 Bio and 3 non-Bio products (14 types). Update: minimum was raised to 10 of each instead.
 - Output: bar chart premium in % per product type
-- Note: tofu shows a negative premium, probably because almost all tofu is Bio and the few non-Bio ones are flavoured/smoked -> check by hand before we say anything. Update: tofu showed negative premium because organic brands without bio in their names were excluded. After they got added back when organic rule got updated was updated to include brands like alnatura etc. they premium turned out to be positive after all. 
+- Note: tofu shows a negative premium, probably because almost all tofu is Bio and the few non-Bio ones are flavoured/smoked -> check by hand before we say anything. Update: tofu showed negative premium because organic brands without bio in their names were excluded. After they got added back when organic rule got updated to include brands like alnatura etc. they premium turned out to be positive after all. 
 - Page: Comparisons
 
 ### Q7 - Best pack for my budget *(optional, open)*
