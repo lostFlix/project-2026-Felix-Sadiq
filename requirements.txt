@@ -1,0 +1,4 @@
+# Listing the packages our streamlit app needs so streamlit cloud can install them
+streamlit
+pandas
+matplotlib
