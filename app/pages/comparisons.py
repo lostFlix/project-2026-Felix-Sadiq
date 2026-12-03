@@ -26,8 +26,8 @@ plant = df[df["group"] == "plant"] # keeps only plant rows in a new table
 plant_no_legumes = plant[plant["product_type"] != "huelsenfruechte"]["chf_per_100g_protein"].median() # median of plant products without lentils and beans
 
 col1, col2 = st.columns(2)  # splits the page into 2 boxes side by side
-col1.metric("Animal protein, median per 100 g", "CHF " + str(round(medians["animal"], ".2f")))  # show a big number in the animal box
-col2.metric("Plant protein, median per 100 g", "CHF " + str(round(medians["plant"], ".2f")))  # shows a big number in the plant box
+col1.metric("Animal protein, median per 100 g", "CHF " + format(medians["animal"], ".2f"))  # show a big number in the animal box
+col2.metric("Plant protein, median per 100 g", "CHF " + format(medians["plant"], ".2f"))  # shows a big number in the plant box
 
 colors = table["group"].map({"animal": "tab:blue", "plant": "tab:orange"})  # Picks blue for animal and orange for plant 
 plt.figure(figsize=(9, 5.5))  # plots an empty chart with fixed size
