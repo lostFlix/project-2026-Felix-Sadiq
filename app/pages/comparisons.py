@@ -26,14 +26,14 @@ plant = df[df["group"] == "plant"] # keeps only plant rows in a new table
 plant_no_legumes = plant[plant["product_type"] != "huelsenfruechte"]["chf_per_100g_protein"].median() # median of plant products without lentils and beans
 
 col1, col2 = st.columns(2)  # splits the page into 2 boxes side by side
-col1.metric("Animal protein, median per 100 g", "CHF " + str(round(medians["animal"], 2)))  # show a big number in the animal box
-col2.metric("Plant protein, median per 100 g", "CHF " + str(round(medians["plant"], 2)))  # shows a big number in the plant box
+col1.metric("Animal protein, median per 100 g", "CHF " + str(round(medians["animal"], ".2f")))  # show a big number in the animal box
+col2.metric("Plant protein, median per 100 g", "CHF " + str(round(medians["plant"], ".2f")))  # shows a big number in the plant box
 
 colors = table["group"].map({"animal": "tab:blue", "plant": "tab:orange"})  # Picks blue for animal and orange for plant 
 plt.figure(figsize=(9, 5.5))  # plots an empty chart with fixed size
 plt.barh(table["product_en"], table["chf_per_100g_protein"], color=colors)  # adds the horizontal bars
-plt.axvline(medians["animal"], color="tab:blue", linestyle="--", label="All animal: " + str(round(medians["animal"], ".2f"))) # adds vertical dashed line at the animal median price
-plt.axvline(medians["plant"], color="tab:orange", linestyle="--", label="All plant: " + str(round(medians["plant"], ".2f"))) # adds vertical dashed line at the plant median
+plt.axvline(medians["animal"], color="tab:blue", linestyle="--", label="All animal: " + str(round(medians["animal"], 2))) # adds vertical dashed line at the animal median price
+plt.axvline(medians["plant"], color="tab:orange", linestyle="--", label="All plant: " + str(round(medians["plant"], 2))) # adds vertical dashed line at the plant median
 plt.axvline(plant_no_legumes, color="tab:orange", linestyle=":", label="Plant without lentils & beans: " + str(round(plant_no_legumes, 2))) # adds vertical dashed line at the plant median without legumes
 lines, labels = plt.gca().get_legend_handles_labels() # collects three lines and their labels for the legend
 plt.legend(handles=[Patch(color="tab:blue", label="animal"), Patch(color="tab:orange", label="plant")] + lines, loc="upper right") # adds two colour boxes for product categories and three lines for the different median prices
