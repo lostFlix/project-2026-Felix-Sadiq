@@ -93,8 +93,6 @@ def price_breakdown(row):
         st.info('Left for later: ' + row['note_en'].replace(' | ', ' · '))
     if row['promo_price']:
         st.warning('Contains a promo price, normally a bit more expensive.')
-    if row['price_estimated'] or row['nutrition_estimated']:
-        st.caption('Partly estimated values (Aldi fruit prices = Lidl prices, bread nutrition often reference values).')
 
 
 # 2) sidebar filters
@@ -112,8 +110,6 @@ df = filter_ideas(ideas, shops, max_price, low_fat, vegan, hunger, diets, only_p
 
 # 3) page
 st.title('Q4: Build your lunch')
-st.warning('Work in progress: this page was mostly built with AI and is not finished. '
-           'Aldi fruit/veg prices are copied from Lidl and fruit/veg nutrition values are AI estimates.')
 st.write('You are hungry, want a healthy lunch without cooking and want to pay little at the till. '
          'One lunch = bread + one topping + one protein side + one fruit/veg, at least 25 g protein. '
          f'**{len(df)} of {len(ideas[ideas["set"] == "all"])} ideas** fit your filters.')
