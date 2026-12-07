@@ -1,11 +1,11 @@
 # Q1 - Protein per franc: which product gives me 100 g protein for the least money?
 # same analysis as app/pages/1_Q1_Protein_per_franc.py, only the look is different
+import altair as alt
 import pandas as pd
-import matplotlib.pyplot as plt
 import streamlit as st
+import style
 
-st.title("Q1: Protein per franc")
-st.write("Which product gives me 100 g protein for the least money?")
+style.hero(1, "Protein per franc.", "Which product gives me 100 g protein for the least money?", style.BLUE)
 
 df = pd.read_csv("data/processed/products_clean.csv")
 
@@ -37,38 +37,69 @@ ready_only = st.toggle("Only ready to eat (without dry lentils & beans)", value=
 if ready_only:
     df = df[~dry]   # ~ makes "not"
 
-top10 = df.sort_values("chf_per_100g_protein").head(10)
+top10 = df.sort_values("chf_per_100g_protein").head(10).reset_index(drop=True)
 best = top10.iloc[0]   #the winner = first row
 
-#3 big numbers on top
-c1, c2, c3 = st.columns(3)
-c1.metric("Cheapest protein", best["product"])
-c2.metric("CHF per 100 g protein", f"{best['chf_per_100g_protein']:.2f}")
-c3.metric(f"Price per pack ({best['shop']}, {best['package_g']:.0f} g)", f"CHF {best['price_chf']:.2f}")
+style.kpis([
+    ("Cheapest protein", best["product"], f"{best['shop']} · {best['type']}", style.SHOP_COLORS[best["shop"]]),
+    ("CHF per 100 g protein", f"{best['chf_per_100g_protein']:.2f}", "lower = better", style.BLUE),
+    ("Price per pack", f"CHF {best['price_chf']:.2f}", f"{best['package_g']:.0f} g pack", style.INK),
+    ("Products compared", f"{len(df)}", "after all filters", style.GRAY),
+])
 
-cols = ["shop", "product", "type", "package_g", "price_chf", "protein_100g", "chf_per_100g_protein"]
-#nicer column names and numbers with 2 decimals
-table_style = {"shop": "Shop", "product": "Product", "type": "Type",
-               "package_g": st.column_config.NumberColumn("Pack", format="%d g"),
-               "price_chf": st.column_config.NumberColumn("Price per pack", format="CHF %.2f"),
-               "protein_100g": st.column_config.NumberColumn("Protein per 100 g", format="%.1f g"),
-               "chf_per_100g_protein": st.column_config.NumberColumn("CHF per 100 g protein", format="%.2f")}
+tooltip = [alt.Tooltip("product:N", title="Product"), alt.Tooltip("shop:N", title="Shop"),
+           alt.Tooltip("type:N", title="Type"), alt.Tooltip("package_g:Q", title="Pack (g)", format=".0f"),
+           alt.Tooltip("price_chf:Q", title="Price per pack (CHF)", format=".2f"),
+           alt.Tooltip("protein_100g:Q", title="Protein per 100 g", format=".1f"),
+           alt.Tooltip("chf_per_100g_protein:Q", title="CHF per 100 g protein", format=".2f")]
 
-with st.container(border=True):
+with style.card("q1_1"):
     st.subheader("Top 10 cheapest protein")
-    labels = top10["product"] + " (" + top10["shop"] + ", CHF " + top10["price_chf"].map("{:.2f}".format) + " per pack)"
-    bar_colors = ["#444444"] + ["#b5b5b5"] * (len(top10) - 1)   #winner dark, the rest light gray
-    fig, ax = plt.subplots(figsize=(9, 4.5))
-    ax.barh(labels, top10["chf_per_100g_protein"], color=bar_colors)
-    ax.invert_yaxis()   #so the cheapest is on top
-    ax.set_xlabel("CHF per 100 g protein")
-    ax.bar_label(ax.containers[0], fmt="%.2f", padding=3, color="#555555")   #number next to each bar
-    fig.tight_layout()
-    st.pyplot(fig)
-    st.dataframe(top10[cols], column_config=table_style, hide_index=True)
+    st.caption("Move the mouse over a bar for all details. Color = shop.")
+    top10["label"] = (top10.index + 1).astype(str) + ".  " + top10["product"]   #rank in front, so 2 equal names stay 2 bars
+    sel = style.hover("label")
+    base = alt.Chart(top10).encode(
+        y=alt.Y("label:N", sort=None, title=None, axis=alt.Axis(labelLimit=330, labelFontSize=13, labelColor=style.INK, ticks=False)),
+        x=alt.X("chf_per_100g_protein:Q", title="CHF per 100 g protein"))
+    bars = base.mark_bar(cornerRadiusEnd=9, height=24).encode(
+        color=alt.Color("shop:N", scale=style.shop_scale(), legend=alt.Legend(title=None, orient="top")),
+        opacity=alt.condition(sel, alt.value(1), alt.value(0.3)),
+        tooltip=tooltip).add_params(sel)
+    labels = base.mark_text(align="left", dx=7, fontSize=13, fontWeight=600, color=style.INK).encode(
+        text=alt.Text("chf_per_100g_protein:Q", format=".2f"))
+    style.show(bars + labels, height=400)
+    cols = ["shop", "product", "type", "package_g", "price_chf", "protein_100g", "chf_per_100g_protein"]
+    table_style = {"shop": "Shop", "product": "Product", "type": "Type",
+                   "package_g": st.column_config.NumberColumn("Pack", format="%d g"),
+                   "price_chf": st.column_config.NumberColumn("Price per pack", format="CHF %.2f"),
+                   "protein_100g": st.column_config.NumberColumn("Protein per 100 g", format="%.1f g"),
+                   "chf_per_100g_protein": st.column_config.NumberColumn("CHF per 100 g protein", format="%.2f")}
+    with st.expander("Show as table"):
+        st.dataframe(top10[cols], column_config=table_style, hide_index=True)
 
-with st.container(border=True):
+with style.card("q1_2"):
+    st.subheader("Every product at a glance")
+    st.caption("Shift + scroll to zoom, drag to move, double click to reset. Click a shop in the legend to show only that shop.")
+    shop_pick = alt.selection_point(fields=["shop"], bind="legend")
+    dots = alt.Chart(df).mark_circle(size=85, stroke="white", strokeWidth=0.8).encode(
+        x=alt.X("protein_100g:Q", title="Protein per 100 g"),
+        y=alt.Y("chf_per_100g_protein:Q", title="CHF per 100 g protein (log scale)", scale=alt.Scale(type="log")),
+        color=alt.Color("shop:N", scale=style.shop_scale(), legend=alt.Legend(title=None, orient="top")),
+        opacity=alt.condition(shop_pick, alt.value(0.8), alt.value(0.05)),
+        tooltip=tooltip).add_params(shop_pick).add_params(style.zoom())
+    style.show(dots, height=430)
+
+with style.card("q1_3"):
     st.subheader("Cheapest product of each type")
     #first sort, then keep only the first (= cheapest) row of each type
     best_per_type = df.sort_values("chf_per_100g_protein").drop_duplicates(subset="product_type")
-    st.dataframe(best_per_type[cols], column_config=table_style, hide_index=True)
+    sel2 = style.hover("type")
+    type_bars = alt.Chart(best_per_type).mark_bar(cornerRadiusEnd=8, height=16).encode(
+        y=alt.Y("type:N", sort="x", title=None, axis=alt.Axis(labelLimit=260, labelColor=style.INK, ticks=False)),
+        x=alt.X("chf_per_100g_protein:Q", title="CHF per 100 g protein"),
+        color=alt.Color("shop:N", scale=style.shop_scale(), legend=alt.Legend(title=None, orient="top")),
+        opacity=alt.condition(sel2, alt.value(1), alt.value(0.3)),
+        tooltip=tooltip).add_params(sel2)
+    style.show(type_bars, height=max(260, 24 * len(best_per_type)))
+    with st.expander("Show as table"):
+        st.dataframe(best_per_type[cols], column_config=table_style, hide_index=True)

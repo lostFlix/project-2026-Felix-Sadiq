@@ -2,8 +2,10 @@
 # same page as app/pages/4_Q4_Build_your_lunch.py, only the look is different
 # data: data/processed/lunch_ideas.csv (made by src/build_lunch.py + src/combine_lunch.py)
 # price = what you pay at the till (whole packs), see src/combine_lunch.py
+import altair as alt
 import pandas as pd
 import streamlit as st
+import style
 
 STORES = {'aldi': 'Aldi', 'lidl': 'Lidl', 'coop': 'Coop', 'migros': 'Migros'}
 DIETS = {'meat': 'Meat', 'fish': 'Fish', 'vegetarian': 'Vegetarian', 'vegan': 'Vegan'}
@@ -73,7 +75,7 @@ def week_plan(df, days=5):
 
 def lunch_card(title, row, value_text):
     """one box with a lunch: title, the main number, and what you buy"""
-    with st.container(border=True):
+    with style.card("q4_" + title.replace(" ", "_")):
         st.caption(title)
         if row is None:
             st.write('No lunch fits your filters.')
@@ -110,10 +112,9 @@ only_pareto = st.sidebar.toggle('Best list only (Pareto)',
 df = filter_ideas(ideas, shops, max_price, low_fat, vegan, hunger, diets, only_pareto)
 
 # 3) page
-st.title('Q4: Build your lunch')
-st.write('You are hungry, want a healthy lunch without cooking and want to pay little at the till. '
-         'One lunch = bread + one topping + one protein side + one fruit/veg, at least 25 g protein. '
-         f'**{len(df)} of {len(ideas[ideas["set"] == "all"])} ideas** fit your filters.')
+style.hero(4, 'Build your lunch.', 'You are hungry, want a healthy lunch without cooking and want to pay little at the till. '
+           'One lunch = bread + one topping + one protein side + one fruit/veg, at least 25 g protein.', style.PURPLE)
+st.write(f'**{len(df)} of {len(ideas[ideas["set"] == "all"])} ideas** fit your filters.')
 
 # the 4 questions from the prof, answered live with the current filters
 c1, c2, c3, c4 = st.columns(4)
@@ -163,7 +164,33 @@ with tab2:
     shop_table = df.groupby('shop').agg(Ideas=('price_chf', 'size'), Cheapest=('price_chf', 'min'),
                                         Median_CHF_per_30g_protein=('chf_per_30g_protein', 'median'))
     st.dataframe(shop_table.sort_values('Median_CHF_per_30g_protein'))
-    st.bar_chart(shop_table['Median_CHF_per_30g_protein'])
+    #every lunch idea as a dot: price at the till vs protein, hover shows what you buy
+    st.subheader('Price vs. protein')
+    st.caption('Every dot is a lunch idea. Shift + scroll to zoom, drag to move, click a shop in the legend to show only that shop.')
+    shop_pick = alt.selection_point(fields=['shop'], bind='legend')
+    dots = alt.Chart(df).mark_circle(size=140, stroke='white', strokeWidth=1).encode(
+        x=alt.X('price_chf:Q', title='Price at the till (CHF)'),
+        y=alt.Y('protein_g:Q', title='Protein (g)'),
+        color=alt.Color('shop:N', scale=style.shop_scale(), legend=alt.Legend(title=None, orient='top')),
+        opacity=alt.condition(shop_pick, alt.value(0.85), alt.value(0.06)),
+        tooltip=[alt.Tooltip('shopping:N', title='You buy'), alt.Tooltip('shop:N', title='Shop'),
+                 alt.Tooltip('price_chf:Q', title='CHF', format='.2f'), alt.Tooltip('protein_g:Q', title='Protein g', format='.0f'),
+                 alt.Tooltip('kcal:Q', title='kcal'), alt.Tooltip('chf_per_30g_protein:Q', title='CHF / 30 g protein', format='.2f')]
+    ).add_params(shop_pick).add_params(style.zoom())
+    style.show(dots, height=420)
+    sel = style.hover('shop')
+    med = shop_table.reset_index()
+    shop_bars = alt.Chart(med).mark_bar(cornerRadiusTopLeft=12, cornerRadiusTopRight=12, width=70).encode(
+        x=alt.X('shop:N', sort='y', title=None, axis=alt.Axis(labelFontSize=14, labelColor=style.INK, labelFontWeight=600, labelAngle=0, ticks=False)),
+        y=alt.Y('Median_CHF_per_30g_protein:Q', title='Median CHF per 30 g protein'),
+        color=alt.Color('shop:N', scale=style.shop_scale(), legend=None),
+        opacity=alt.condition(sel, alt.value(1), alt.value(0.35)),
+        tooltip=[alt.Tooltip('shop:N', title='Shop'), alt.Tooltip('Ideas:Q', title='Ideas'),
+                 alt.Tooltip('Cheapest:Q', title='Cheapest lunch CHF', format='.2f'),
+                 alt.Tooltip('Median_CHF_per_30g_protein:Q', title='Median CHF / 30 g protein', format='.2f')]).add_params(sel)
+    bar_text = alt.Chart(med).mark_text(dy=-12, fontSize=15, fontWeight=700, color=style.INK).encode(
+        x=alt.X('shop:N', sort='y'), y='Median_CHF_per_30g_protein:Q', text=alt.Text('Median_CHF_per_30g_protein:Q', format='.2f'))
+    style.show(shop_bars + bar_text, height=300)
 
 with tab3:
     st.write('5 lunches for the week: best price per protein, but every day another bread and another topping.')
