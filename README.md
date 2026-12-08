@@ -5,8 +5,25 @@ Data Analysis with Python (Felix & Sadiq)
 **GitHub:** https://github.com/lostFlix/project-2026-Felix-Sadiq
 **Presentation:** [reports/presentation.pdf](reports/presentation.pdf)
 
-Main question: where in Zurich do I get the cheapest protein for my lunchbreak at uni? 
-We compare Aldi, Lidl, Coop and Migros
+Main question: Where in Zurich do I get the cheapest protein for my lunchbreak at uni?
+And how do supermarkets differ in prices of certain products? We compare Aldi, Lidl, Coop and Migros
+
+## 3 Takeaways
+- Shopping “the same products” at a discounter does save a significant amount of money:
+  In numbers; Aldi 110.95 vs. Coop 181.52 CHF for the same basket --> coop is 64% more expensive than Aldi.
+- I got kind of surprised when I saw that lentils are the cheapest protein source in this analysis
+- I realized how dramatic “missing data” affects the analysis especially if you want to compare products (here nutrition scales) so data collecting and cleaning is the most important part.
+
+## Ai-Disclaimer
+- Q1-3 I did by myself I surely asked AI for some help and how to solve the questions in code language.
+- Q4 partly AI partly human. Like the label ideas and the starting code does come from me but to mostly bread and veggies, I asked AI to copy my code for Toppings.
+  The idea and the way I decided to label the products using general categories and dummy variables came from me. I also selected which products to take from the dataset myself and then told AI to search for the following keywords in the dataset and check whether it worked and whether everything was available.
+- Q5–6 was done by Sadiq.
+- Website V1 was my attempt to build a website after coding and learning through coding with AI. So it was partly AI-assisted, but I did a big part of the actual coding myself.
+- The other version was fully AI-generated, also to show you something visually appealing and easy to understand.
+- Data collection was fully AI-driven. However, I had to constantly supervise the agent because of errors.
+- Data cleaning was partly done by me and partly by AI. While coding with the dataset, errors kept occurring, especially when categorizing the products.
+- I used AI to translate my text but put a lot of effort into writing and correcting texts to make sure you guys don't feel like I just asked AI to answer the questions.
 
 ## How we got the Data
 - `data/raw/products_raw.csv` --> all data from Aldi, Lidl, Migros and Coop

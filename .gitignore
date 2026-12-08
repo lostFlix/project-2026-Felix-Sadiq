@@ -222,3 +222,5 @@ __marimo__/
 .DS_Store
 data/raw/photos/
 *.zip
+# Word/PowerPoint lock files
+~$*
